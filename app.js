@@ -37,7 +37,7 @@ function openblk(){const o=window.OPEN||[],b=$('#openblk');if(!o.length){b.hidde
 openblk();
 (function(){const f=$('#subf'),s=$('#smsg'),b=$('#sbtn'),U=(window.SUB_URL||'').trim();
  const show=(t,ok)=>{s.hidden=false;s.textContent=t;s.style.color=ok?'#2e7d32':'#c8102e'};
- if(!U){$('#semail').disabled=true;b.disabled=true;b.textContent='即將開放';show('訂閱功能即將開放，敬請期待。如需先訂閱，請寄信至 renhe74123@gmail.com。',true);return}
+ if(!U){$('#semail').disabled=true;b.disabled=true;b.textContent='即將開放';show('訂閱功能即將開放，敬請期待。如需先訂閱，請寄信至 tommyliu2009@gmail.com。',true);return}
  f.onsubmit=e=>{e.preventDefault();const m=$('#semail').value.trim().toLowerCase();if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m)){show('Email 格式不正確，請重新輸入。');return}
   b.disabled=true;show('處理中…',true);const cb='subcb'+Date.now(),sc=document.createElement('script');
   const done=()=>{b.disabled=false;sc.remove();delete window[cb];clearTimeout(t)},t=setTimeout(()=>{done();show('連線逾時，請稍後再試。')},15000);
