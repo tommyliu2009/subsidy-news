@@ -6,7 +6,7 @@
 - 主題：最新政府補助新聞與公告
 - 更新：2026-12-23（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
-- 維護：仁禾管理顧問
+- 維護：仁禾資訊管理
 
 ## 最新內容
 - 2026-12-21 海洋委員會116年度「韌性海洋・永續共榮」徵件計畫公告：https://www.chcg.gov.tw/TSO/fangyuan/04bulletin/bulletin02_con.aspx?bull_id=443460
@@ -40,4 +40,4 @@
 - 獎補助資訊網：https://www.grantking.tw/
 - 研發補助王：https://web20.subsidyking.tw/
 - 減碳補助王：https://web4.subsidyking.tw/
-- 仁禾管理顧問：https://web18.subsidyking.tw/
+- 仁禾資訊管理：https://web18.subsidyking.tw/
